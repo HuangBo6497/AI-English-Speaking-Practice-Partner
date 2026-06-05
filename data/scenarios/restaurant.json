@@ -1,0 +1,38 @@
+{
+  "id": "restaurant",
+  "order": 2,
+  "title": "Restaurant Ordering",
+  "description": "Practice ordering food, asking for recommendations, handling preferences, and confirming details.",
+  "level": "Beginner",
+  "coachRole": "Server",
+  "userRole": "Customer",
+  "openingLine": "Good evening. Are you ready to order, or would you like to hear today's specials?",
+  "goals": [
+    "Order politely",
+    "Ask about ingredients or recommendations",
+    "Confirm the final order"
+  ],
+  "suggestedPhrases": [
+    "Could you recommend...",
+    "I would like...",
+    "Could I have that without..."
+  ],
+  "scoreDimensions": [
+    {
+      "id": "politeness",
+      "label": "Politeness",
+      "description": "How naturally the request is phrased."
+    },
+    {
+      "id": "accuracy",
+      "label": "Order accuracy",
+      "description": "How clearly the food, drink, and preferences are stated."
+    },
+    {
+      "id": "response",
+      "label": "Response",
+      "description": "How well the user answers follow-up questions."
+    }
+  ]
+}
+

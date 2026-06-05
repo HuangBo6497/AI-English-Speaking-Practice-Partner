@@ -1,0 +1,22 @@
+{
+  "name": "ai-english-speaking-practice-partner",
+  "version": "0.1.0",
+  "private": true,
+  "workspaces": [
+    "apps/web",
+    "packages/shared"
+  ],
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "dev:web": "npm --workspace apps/web run dev",
+    "dev:server": "go run ./apps/server/cmd/server",
+    "build": "npm --workspace apps/web run build",
+    "check": "npm --workspace apps/web run check",
+    "test:server": "go test ./apps/server/...",
+    "format:server": "gofmt -w ./apps/server"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
+

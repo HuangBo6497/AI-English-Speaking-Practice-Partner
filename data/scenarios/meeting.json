@@ -1,0 +1,38 @@
+{
+  "id": "meeting",
+  "order": 3,
+  "title": "Team Meeting",
+  "description": "Practice sharing updates, clarifying blockers, proposing next steps, and aligning with teammates.",
+  "level": "Upper intermediate",
+  "coachRole": "Meeting facilitator",
+  "userRole": "Team member",
+  "openingLine": "Let's start with your update. What progress did you make, and what support do you need?",
+  "goals": [
+    "Summarize progress clearly",
+    "Explain blockers without overexplaining",
+    "Propose a concrete next step"
+  ],
+  "suggestedPhrases": [
+    "The main update is...",
+    "The blocker is...",
+    "The next step I suggest is..."
+  ],
+  "scoreDimensions": [
+    {
+      "id": "structure",
+      "label": "Structure",
+      "description": "How clearly the update is organized."
+    },
+    {
+      "id": "collaboration",
+      "label": "Collaboration",
+      "description": "How well the speaker aligns with the team."
+    },
+    {
+      "id": "action",
+      "label": "Actionability",
+      "description": "How concrete the proposed next step is."
+    }
+  ]
+}
+

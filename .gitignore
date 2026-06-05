@@ -1,0 +1,18 @@
+# 前端依赖和构建产物。
+node_modules/
+dist/
+.vite/
+
+# 本地环境变量文件。
+.env
+.env.local
+
+# 运行时练习记录由本地生成。
+data/sessions/*.json
+!data/sessions/.gitkeep
+
+# 日志和生成缓存。
+*.log
+*.tsbuildinfo
+coverage/
+tmp/

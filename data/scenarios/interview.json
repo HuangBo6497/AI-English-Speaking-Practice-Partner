@@ -1,0 +1,38 @@
+{
+  "id": "interview",
+  "order": 1,
+  "title": "Job Interview",
+  "description": "Practice answering interview questions with clear examples, measurable impact, and confident follow-ups.",
+  "level": "Intermediate",
+  "coachRole": "Hiring manager",
+  "userRole": "Candidate",
+  "openingLine": "Welcome. Please introduce yourself and tell me why you are interested in this role.",
+  "goals": [
+    "Answer with a clear structure",
+    "Give examples with measurable results",
+    "Ask one thoughtful follow-up question"
+  ],
+  "suggestedPhrases": [
+    "One example is...",
+    "The result was...",
+    "I am especially interested in..."
+  ],
+  "scoreDimensions": [
+    {
+      "id": "clarity",
+      "label": "Clarity",
+      "description": "How easy the answer is to follow."
+    },
+    {
+      "id": "evidence",
+      "label": "Evidence",
+      "description": "How well the answer uses examples and outcomes."
+    },
+    {
+      "id": "confidence",
+      "label": "Confidence",
+      "description": "How steady and natural the delivery feels."
+    }
+  ]
+}
+
